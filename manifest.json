@@ -1,0 +1,20 @@
+{
+    "manifest_version": 3,
+    "name": "YouTube Remove Right Panel",
+    "version": "1.0",
+    "description": "Removes the right panel on YouTube.",
+    "content_scripts": [
+        {
+            "matches": [
+                "https://www.youtube.com/*"
+            ],
+            "js": [
+                "content.js"
+            ],
+            "run_at": "document_idle"
+        }
+    ],
+    "host_permissions": [
+        "https://www.youtube.com/*"
+    ]
+}
